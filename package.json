@@ -27,7 +27,7 @@
     "build:web": "cd packages/frontend && yarn build:multi",
     "test": "jest",
     "prepare": "husky install",
-    "lint": "cd packages/frontend && eslint src/**/*.{ts,tsx} --ignore-pattern \"/**/*.{d.ts,js}\" --ignore-pattern \"./deployment/dockerfiles/kubeflow/*\"",
+    "lint": "cd packages/frontend && eslint src/**/*.{ts,tsx} \"test/**/*.{ts,tsx}\" --ignore-pattern \"/**/*.{d.ts,js}\" --ignore-pattern \"./deployment/dockerfiles/kubeflow/*\"",
     "lint:fix": "yarn run lint --fix --max-warnings=0",
     "start:dashboard_backend": "cd packages/dashboard-backend && ./gradlew bootRun",
     "pre-commit": "lint-staged"

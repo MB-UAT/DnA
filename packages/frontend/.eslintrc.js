@@ -26,6 +26,12 @@ module.exports = {
     // "eslint-config-prettier/react",
     // "prettier/@typescript-eslint"
   ],
+  overrides: [
+    {
+      files: ['test/**/*.{test,spec}.{ts,tsx,js}'],
+      env: { jest: true },
+    },
+  ],
   rules: {
     'prettier/prettier': [
       0,

@@ -8,4 +8,6 @@
 > Unit Tests
 
 ### What file types are allowed:
-> *.ts
+> *.test.ts or *.test.tsx
+
+Run the tests with `yarn test` from `packages/frontend` or the repository root.
